@@ -1,0 +1,32 @@
+{
+  "changed_rows": 2424,
+  "fetched_rows": 2424,
+  "first_month": "2010-01-01",
+  "generated_at": "2026-12-20T00:29:10.607285+00:00",
+  "latest_by_series": {
+    "44000_inventory_SA": "2026-10-01",
+    "44000_ratio_SA": "2026-10-01",
+    "44000_sales_NSA": "2026-10-01",
+    "44000_sales_SA": "2026-10-01",
+    "441_inventory_SA": "2026-10-01",
+    "441_sales_NSA": "2026-10-01",
+    "441_sales_SA": "2026-10-01",
+    "445_inventory_SA": "2026-10-01",
+    "445_sales_NSA": "2026-10-01",
+    "445_sales_SA": "2026-10-01",
+    "44X72_sales_NSA": "2026-10-01",
+    "44X72_sales_SA": "2026-10-01"
+  },
+  "mode": "full",
+  "observation_count": 2424,
+  "run_id": 1,
+  "series_count": 12,
+  "sha256": {
+    "observations.csv": "93d34b8ead11bbe06f5fdcc4a942cb39abc53c989e5d5ede49835f19c7b9aebb",
+    "series.csv": "307bb0bd9d30e266629aa3b56422e4aacc784be9b5c6d81e479abfefc5af74cf"
+  },
+  "source": "U.S. Census Bureau, Monthly Retail Trade Survey",
+  "source_response_sha256": "30574867a0c271d1e5cae5654626e7970057fc285be48e15c57783fac4177321",
+  "source_transport": "census_archive",
+  "source_updated_at_label": "Wednesday, 16-Dec-26 09:00:55 EST"
+}

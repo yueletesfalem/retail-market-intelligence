@@ -1,0 +1,13 @@
+series_id,label,category,metric,adjustment,unit,source_url
+44000_inventory_SA,Retail trade: inventories,Retail trade,inventory,SA,usd_millions,https://www.census.gov/retail/index.html
+44000_ratio_SA,Retail trade: inventories-to-sales ratio (published),Retail trade,ratio,SA,ratio,https://www.census.gov/retail/index.html
+44000_sales_NSA,Retail trade: sales,Retail trade,sales,NSA,usd_millions,https://www.census.gov/retail/index.html
+44000_sales_SA,Retail trade: sales,Retail trade,sales,SA,usd_millions,https://www.census.gov/retail/index.html
+441_inventory_SA,Motor vehicle and parts dealers: inventories,Motor vehicle and parts dealers,inventory,SA,usd_millions,https://www.census.gov/retail/index.html
+441_sales_NSA,Motor vehicle and parts dealers: sales,Motor vehicle and parts dealers,sales,NSA,usd_millions,https://www.census.gov/retail/index.html
+441_sales_SA,Motor vehicle and parts dealers: sales,Motor vehicle and parts dealers,sales,SA,usd_millions,https://www.census.gov/retail/index.html
+445_inventory_SA,Food and beverage stores: inventories,Food and beverage stores,inventory,SA,usd_millions,https://www.census.gov/retail/index.html
+445_sales_NSA,Food and beverage stores: sales,Food and beverage stores,sales,NSA,usd_millions,https://www.census.gov/retail/index.html
+445_sales_SA,Food and beverage stores: sales,Food and beverage stores,sales,SA,usd_millions,https://www.census.gov/retail/index.html
+44X72_sales_NSA,Retail and food services: sales,Retail and food services,sales,NSA,usd_millions,https://www.census.gov/retail/index.html
+44X72_sales_SA,Retail and food services: sales,Retail and food services,sales,SA,usd_millions,https://www.census.gov/retail/index.html
