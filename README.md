@@ -116,7 +116,7 @@ The keyless archive downloads the **entire** official release file even when onl
 | `.github/workflows/` | CI and scheduled refresh definitions |
 | `docs/` | Architecture, business findings, test results, résumé/LinkedIn copy and interview guide |
 
-## Data limitations and attribution
+## Data limitations
 
 - Source: U.S. Census Bureau [Monthly Retail Trade Survey](https://www.census.gov/retail/index.html), [time-series downloads](https://www.census.gov/econ_datasets/), [release calendar](https://www.census.gov/retail/release_schedule.html) and [definitions](https://www.census.gov/retail/definitions.html). This is not an official Census product.
 - Values are nationwide survey estimates, generally nominal and subject to revision. They do not describe individual retailers, profit margins, SKU counts or regional markets. Don’t add overlapping industry aggregates or equate advance estimates with the monthly archive.
