@@ -1,0 +1,40 @@
+name: retail-intelligence
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: retail
+      POSTGRES_DB: retail
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-localretail}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U retail -d retail"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  etl:
+    user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
+    build: .
+    environment:
+      DATABASE_URL: postgresql://retail:${POSTGRES_PASSWORD:-localretail}@db:5432/retail
+      CENSUS_API_KEY: ${CENSUS_API_KEY:-}
+      RETAIL_TRANSPORT: ${RETAIL_TRANSPORT:-census_archive}
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["python","-m","retail_etl","sync","--out","/snapshot"]
+    volumes:
+      - ./data/snapshot:/snapshot
+    profiles: ["ingest"]
+  dashboard:
+    user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      RETAIL_SNAPSHOT_DIR: /snapshot
+    volumes:
+      - ./data/snapshot:/snapshot:ro
+volumes:
+  postgres-data:

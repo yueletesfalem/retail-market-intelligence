@@ -1,0 +1,5 @@
+pandas==2.3.3
+psycopg[binary]==3.3.10
+requests==2.34.2
+streamlit==1.68.0
+altair==6.4.0

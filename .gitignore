@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+.DS_Store
+.streamlit/secrets.toml
+.coverage
+
+# Keep local credentials and desktop files out of the repo.
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.DS_Store
