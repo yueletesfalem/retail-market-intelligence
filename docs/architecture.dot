@@ -1,0 +1,22 @@
+digraph Project {
+graph [rankdir=LR,bgcolor="#F4F8FB",fontname="DejaVu Sans",pad=.30,nodesep=.32,ranksep=.55,
+ label="AUTOMATED RETAIL MARKET INTELLIGENCE PLATFORM",labelloc=t,fontsize=17,fontcolor="#10273B"];
+node [shape=box,style="rounded,filled",color="#D0DFE9",fillcolor=white,fontname="DejaVu Sans",fontcolor="#152E43",fontsize=11,margin=".26,.19"];
+edge [color="#507489",fontname="DejaVu Sans",fontcolor="#26495E",fontsize=9,arrowsize=.70];
+source [label="U.S. Census Bureau\nMonthly Retail Trade",fillcolor="#DCECF6"];
+schedule [label="GitHub Actions\nWeekly schedule and manual trigger",fillcolor="#DCECF6"];
+etl [label="Python + Pandas\nExtract · normalize · validate\nRe-read recent months for revisions",fillcolor="#D5EFE9"];
+db [label="PostgreSQL\nSeries metadata + monthly facts\nComposite key and transactional upsert"];
+audit [label="Run audit\nFetch/load counts and errors"];
+snapshot [label="Validated CSV snapshot\nSeries · observations · manifest"];
+dash [label="Streamlit\nTrends · inventory · seasonality\nInteractive filters and CSV export",fillcolor="#D5EFE9"];
+source -> etl [label=" ZIP/CSV via HTTPS\n JSON API optional"];
+schedule -> etl [label=" trigger"];
+etl -> db [label=" transaction"];
+etl -> audit [label=" run status"];
+db -> snapshot [label=" export"];
+snapshot -> dash [label=" read-only"];
+snapshot -> etl [label=" seed fresh CI database",style=dashed,constraint=false];
+{rank=same;source;schedule}
+{rank=same;db;audit}
+}
